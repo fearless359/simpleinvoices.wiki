@@ -211,11 +211,11 @@ phpSettings.display_errors 			= 0
 
 === Description ===
 {| class="wikitable"
-! Options || Description ||
+! Options || Description
 |-
-| 0  || Off ||
+| 0  || Off
 |-
-| 1  || On ||
+| 1  || On
 |}
 ----
 
