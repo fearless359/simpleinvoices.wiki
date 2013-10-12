@@ -163,28 +163,30 @@ debug.level 						= All
 {| class="wikitable"
 ! Options !! Description !! Note
 |-
-| level || None is Off<br> All is On || 
+| level || '''None''' is Off<br>'''All''' is On || 
 |}
 ----
 
 == Error reporting==
-
+The '''error.''' section sets the [PHP error reporting level](http://php.net/manual/en/function.error-reporting.php) in SimpleInvoices.
 === .ini ===
 ```
 debug.error_reporting 					= 0
 ```
 
 === Description ===
-
-This sets the PHP error reporting level, refer: http://au.php.net/manual/en/function.error-reporting.php for full PHP list
-
-Main ones to use are
-|| *Error_reporting level* || *Description* ||
-|| 0  || Turn off errors ||
-|| -1  || Show all errors - same as E_ALL ||
-|| E_STRICT || PHP interoperability and compatibility errors ||
-|| E_ERROR || Show simple running errors ||
-
+Some of the main ones to use are
+{| class="wikitable"
+! Error_reporting level !! Description
+|-
+| 0  || Turn off errors
+|-
+| -1  || Show all errors - same as E_ALL
+|-
+| E_STRICT || PHP interoperability and compatibility errors
+|-
+| E_ERROR || Show simple running errors
+|}
 ----
 
 == Timezone ==
