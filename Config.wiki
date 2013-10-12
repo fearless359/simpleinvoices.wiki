@@ -168,7 +168,7 @@ debug.level 						= All
 ----
 
 == Error reporting==
-The '''error.''' section sets the [http://php.net/manual/en/function.error-reporting.php | PHP error reporting level] in SimpleInvoices.
+The '''error.''' section sets the [http://php.net/manual/en/function.error-reporting.php PHP error reporting level] in SimpleInvoices.
 === .ini ===
 ```
 debug.error_reporting 					= 0
@@ -190,18 +190,18 @@ Some of the main ones to use are
 ----
 
 == Timezone ==
-
 === .ini ===
 ```
 phpSettings.date.timezone 			= UTC
 ```
 
 === Description ===
-Set this to your timezone, UTC is the default. Refer: http://au.php.net/manual/en/timezones.php for the list of all timezones
+Set this to your timezone, UTC is the default. Refer: [http://au.php.net/manual/en/timezones.php List of all PHP Time Zones].
 
 ----
 
 == Display errors==
+This sets the php settings for displaying errors and startup errors.
 
 === .ini ===
 ```
@@ -210,12 +210,13 @@ phpSettings.display_errors 			= 0
 ```
 
 === Description ===
-
-This sets the php settings for displaying errors
-|| *Options* || *Description* ||
-|| 0  || Off ||
-|| 1  || On ||
-
+{| class="wikitable"
+! Options || Description ||
+|-
+| 0  || Off ||
+|-
+| 1  || On ||
+|}
 ----
 
 == Version info ==
@@ -230,17 +231,17 @@ Details the version of Simple Invoices that you are using
 
 ----
 
-== config/define.php settings ==
+= config/define.php settings =
 
-===  Environment ===
+==  Environment ==
 
-If $environment is not = "production" then this allows you to have another local config file for your dev or other purposes //ie. dev.config.ini//
+If '''$environment''' is not = '''"production"''' then this allows you to have another local config file for your '''dev''' or other purposes ie., '''''dev.config.ini'''''
 
-any config.ini setting in this extra file(which wont be kept in svn) will overwrite config.ini values
+Any settings in this '''''extra'' config.ini''' file (which will not be kept in SVN/GitHub) will overwrite '''config.ini''' values
 
-this way everyone can have there own conf setting without messing with anyones setting
+This way, everyone can have there own config setting without messing with anyone else's settings.
 
-{{{
+```
 /*
 RELEASE TODO: make sure $environment is set back to live
 */
@@ -248,4 +249,4 @@ $environment = "dev"; //test,staging,dev,live etc..
 
 define("TB_PREFIX","si_"); // default table prefix si_ -  Old variable: $tb_prefix = "si_";
 
-}}}
+```
