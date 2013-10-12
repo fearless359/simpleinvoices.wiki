@@ -1,4 +1,4 @@
-#summary Config.ini explained.
+'''config.ini'''  and '''define.php''' explained.
 
 = config/config.ini settings =
 
