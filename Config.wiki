@@ -7,6 +7,7 @@ This page details the various options in the Simple Invoices config file ( <b>co
 ----
 
 == Database ==
+The '''database.''' section details your database connection parameters. 
 
 === .ini ===
 ```
@@ -21,7 +22,6 @@ database.params.port   		        	= 3306
 
 === Description ===
 
-The '''database.''' section details your database connection details. 
 {| class="wikitable"
 ! Options !! Description
 |-
@@ -42,7 +42,7 @@ The '''database.''' section details your database connection details.
 ----
 
 == Authentication ==
-The '''authentication.''' section details your web access details. 
+The '''authentication.''' section details your web access mode. 
 === .ini ===
 ```
 authentication.enabled	 			= false
@@ -61,7 +61,7 @@ authentication.http 				=
 ----
 
 == Data Export ==
-
+The '''export.''' section details your document export parameters. 
 === .ini ===
 ```
 export.spreadsheet		 		= xls
@@ -76,19 +76,29 @@ export.pdf.bottommargin 			= 15
 
 === Description ===
 
-|| *Options* || *Description* ||
-|| .spreadsheet || Enter 'xls' for MS Excel export, use 'ods' for Open Document export ||
-|| .wordprocessor || Enter 'doc' for MS Word export, use 'odt' for Open Document export ||
-|| .pdf.screensize || Screen resolution for PDF||
-|| .pdf.papersize || Papersize for PDF.  Can be A4, Letter, etc..||
-|| .pdf.leftmargin || Left indent margin width||
-|| .pdf.rightmargin || Right indent margin width||
-|| .pdf.topmargin || Top indent margin width||
-|| .pdf.bottommargin || Bottom indent margin width||
-
+{| class="wikitable"
+! Options !! Description !! Note
+|-
+| .spreadsheet || Enter 'xls' for MS Excel export, use 'ods' for Open Document export ||
+|-
+| .wordprocessor || Enter 'doc' for MS Word export, use 'odt' for Open Document export ||
+|-
+| .pdf.screensize || Screen resolution for PDF||
+|-
+| .pdf.papersize || Papersize for PDF.  Can be A4, Letter, etc..||
+|-
+| .pdf.leftmargin || Left indent margin width||
+|-
+| .pdf.rightmargin || Right indent margin width||
+|-
+| .pdf.topmargin || Top indent margin width||
+|-
+| .pdf.bottommargin || Bottom indent margin width||
+|}
 ----
 
 == Localization ==
+The '''local.''' section details your localisations. 
 
 === .ini ===
 ```
@@ -98,10 +108,13 @@ local.precision					= 2
 
 === Descritpion ===
 
-|| *Options* || *Description* ||
-|| .locale || This sets the location dependent (date, money, numbers, etc..) formatting used in Simple Invoices, refer: http://unicode.org/cldr/data/diff/supplemental/languages_and_territories.html for list of all locales ||
-|| .precision || This is the number of decimal places to format numbers with.  Default is 2 ||
-
+{| class="wikitable"
+! Options !! Description !! Note
+|-
+| .locale || This sets the location dependent (date, money, numbers, etc..) formatting used in Simple Invoices, refer: http://unicode.org/cldr/data/diff/supplemental/languages_and_territories.html for list of all locales ||
+|-
+| .precision || This is the number of decimal places to format numbers with.  Default is 2 ||
+|}
 ----
 
 == Email settings ==
