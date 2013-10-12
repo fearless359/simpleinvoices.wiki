@@ -27,6 +27,6 @@
 |}
 
 == example ==
-```html
+```php
 http://your.simplinvoicesinstall.com/index.php?module=invoices&view=itemised&biller=1&customer=4&product[0]=1&unit_price[0]=88&quantity[0]=7&tax[0][0]=1&note=testset&preference=2&date=2010-06-05&line_items=10
 ```
