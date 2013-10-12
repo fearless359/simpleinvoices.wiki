@@ -118,6 +118,7 @@ local.precision					= 2
 ----
 
 == Email settings ==
+The '''email..''' section details email send settings. 
 
 === .ini ===
 ```
@@ -151,6 +152,7 @@ email.ack 					= false
 ----
 
 == Debug level ==
+The debug '''level.''' used within Simple Invoices
 
 === .ini ===
 ```
@@ -158,11 +160,11 @@ debug.level 						= All
 ```
 
 === Description ===
-The debug level used within Simple Invoices
-|| *Options* || *Description* ||
-|| None || Off ||
-|| All  || On ||
-
+{| class="wikitable"
+! Options !! Description !! Note
+|-
+| level || None is Off<br> All is On || 
+|}
 ----
 
 == Error reporting==
