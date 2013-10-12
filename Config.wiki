@@ -29,13 +29,13 @@ database.params.port   		        	= 3306
 |-
 | utf8 || Default is '''true'''.  || For problems with non-latin characters set inputted data change this to '''false''' and retry ||
 |-
-| host  || Enter the Simple Invoices database server name.  || This is normally '''localhost''' ||
+| host  || Simple Invoices database server name.  || This is normally '''localhost''' ||
 |-
 | username  || The username to connect to your database ||
 |-
 | password  || The password for the above user ||
 |-
-| dbname  || Enter the  Simple Invoices database name. || eg., '''simple_invoices''' ||
+| dbname  || Simple Invoices database name. || eg., '''simple_invoices''' ||
 |-
 | port  || The default MySQL port is '''3306''.  || If your instance is different enter it here ||
 |}
