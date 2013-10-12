@@ -222,7 +222,7 @@ phpSettings.display_errors 			= 0
 == Version info ==
 
 === .ini ===
-```
+```ini
 version.name					= 2009.1
 ```
 
@@ -241,7 +241,7 @@ Any settings in this '''''extra'' config.ini''' file (which will not be kept in 
 
 This way, everyone can have there own config setting without messing with anyone else's settings.
 
-```
+```php
 /*
 RELEASE TODO: make sure $environment is set back to live
 */
