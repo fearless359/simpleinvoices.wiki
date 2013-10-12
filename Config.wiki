@@ -10,7 +10,7 @@ This page details the various options in the Simple Invoices config file ( <b>co
 The '''database.''' section details your database connection parameters. 
 
 === .ini ===
-```
+```ini
 database.adapter        			= pdo_mysql
 database.utf8        	              		= true
 database.params.host     			= localhost
@@ -44,7 +44,7 @@ database.params.port   		        	= 3306
 == Authentication ==
 The '''authentication.''' section details your web access mode. 
 === .ini ===
-```
+```ini
 authentication.enabled	 			= false
 authentication.http 				= 
 ```
@@ -63,7 +63,7 @@ authentication.http 				=
 == Data Export ==
 The '''export.''' section details your document export parameters. 
 === .ini ===
-```
+```ini
 export.spreadsheet		 		= xls
 export.wordprocessor	 			= doc
 export.pdf.screensize 	 			= 800
@@ -101,7 +101,7 @@ export.pdf.bottommargin 			= 15
 The '''local.''' section details your localisations. 
 
 === .ini ===
-```
+```ini
 local.locale					= en-gb
 local.precision					= 2
 ```
@@ -121,7 +121,7 @@ local.precision					= 2
 The '''email..''' section details email send settings. 
 
 === .ini ===
-```
+```ini
 email.host 					= localhost
 email.smtp_auth				 	= false
 email.username			 		=  
@@ -155,7 +155,7 @@ email.ack 					= false
 The debug '''level.''' used within Simple Invoices
 
 === .ini ===
-```
+```ini
 debug.level 						= All
 ```
 
@@ -170,7 +170,7 @@ debug.level 						= All
 == Error reporting==
 The '''error.''' section sets the [http://php.net/manual/en/function.error-reporting.php PHP error reporting level] in SimpleInvoices.
 === .ini ===
-```
+```ini
 debug.error_reporting 					= 0
 ```
 
@@ -191,7 +191,7 @@ Some of the main ones to use are
 
 == Timezone ==
 === .ini ===
-```
+```ini
 phpSettings.date.timezone 			= UTC
 ```
 
@@ -204,7 +204,7 @@ Set this to your timezone, UTC is the default. Refer: [http://au.php.net/manual/
 This sets the php settings for displaying errors and startup errors.
 
 === .ini ===
-```
+```ini
 phpSettings.display_startup_errors 	        = 0
 phpSettings.display_errors 			= 0
 ```
