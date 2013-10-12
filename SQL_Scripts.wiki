@@ -1,4 +1,4 @@
-#summary All information regarding the sql scripts used for install/update of db scheme
+All information regarding the '''sql''' scripts used for install/update of db schema
 
 = Introduction =
 
@@ -6,19 +6,17 @@ Any change to the database design must be done in a couple of places so that eve
 
 
 = Details =
-
-  * ./sys/include/sql_patches.php
-    * Add a new patch to the sql patches file - this file gets run when the users is upgrading from a previous version. SI check what patches has been run when it opens and prompts the user to run the required patches if it finds any unrun
-   * Below is an example sql patch
-{{{
+The following files need to be updated when a database change needs to be propagated - add / modify / delete tables, indexes, fields, keys, etc.
+* '''.include/sql_patches.php'''
+** Add a new patch to the sql patches file - this file gets run when the users is upgrading from a previous version. SI checks what patches have been run when it opens and prompts the user to run the required patches if it finds any not run as yet
+** Below is an example sql patch
+```php
     $patch['249']['name'] = "Make Simple Invoices faster - add index";
     $patch['249']['patch'] = "ALTER TABLE `".TB_PREFIX."invoices` ADD INDEX(`biller_id`) ;";
     $patch['249']['date'] = "20100419";   
-
-}}}
-  * The below 4 files need to be updated with the new fields/changes
-    * sys/databases/json/sample_data.json
-    * sys/databases/json/essential_data.json
-    * databases/mysql/Full_Simple_Invoices.sql
-      * i normally generate this from phpmyadmin once the db is all up to date
-    * sys/databases/mysql/structure.sql
+```
+* '''databases/json/sample_data.json'''
+* '''databases/json/essential_data.json'''
+* '''databases/mysql/Full_Simple_Invoices.sql'''
+* This is normally generated [http://www.phpmyadmin.net phpMyAdmin] once the database is all up to date
+** '''databases/mysql/structure.sql'''
