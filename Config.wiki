@@ -131,15 +131,23 @@ email.ack 					= false
 ```
 
 === Description ===
-|| *Options* || *Description* ||
-|| .host || The server name of your outgoing email server.  This is normally 'localhost' ||
-|| .smtp_auth || Enter 'true' if yoour out going email server requies a username and password to send ||
-|| .username || The username if smtp_auth is 'true' ||
-|| .password || The password if smtp_auth is 'true' ||
-|| .smtpport || The port number for the mail server. Default is 25, use 465 for secure ssl ||
-|| .secure || Email security type, default is '', others are 'ssl' or 'tls' ||
-|| .ack || If you want a read receipt of the email set this to 'true'||
-
+{| class="wikitable"
+! Options !! Description !! Note
+|-
+| host || The server name of your outgoing email server.  || This is normally 'localhost'
+|-
+| smtp_auth || Enter '''true''' if your outgoing email server requires a username and password to send ||
+|-
+| username || The username if smtp_auth is '''true''' ||
+|-
+| password || The password if smtp_auth is '''true''' ||
+|-
+| smtpport || The port number for the mail server. || Default is 25, use 465 for secure ssl
+|-
+| secure || Email security type || Default is blank, others are '''ssl''' or '''tls'''
+|-
+| ack || For read receipt of the email set this to '''true''' ||
+|}
 ----
 
 == Debug level ==
