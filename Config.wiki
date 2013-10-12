@@ -168,7 +168,7 @@ debug.level 						= All
 ----
 
 == Error reporting==
-The '''error.''' section sets the [http://php.net/manual/en/function.error-reporting.php](PHP error reporting level) in SimpleInvoices.
+The '''error.''' section sets the [http://php.net/manual/en/function.error-reporting.php | PHP error reporting level] in SimpleInvoices.
 === .ini ===
 ```
 debug.error_reporting 					= 0
