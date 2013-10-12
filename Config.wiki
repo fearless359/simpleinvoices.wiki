@@ -111,7 +111,7 @@ local.precision					= 2
 {| class="wikitable"
 ! Options !! Description !! Note
 |-
-| .locale || This sets the location dependent (date, money, numbers, etc..) formatting used in Simple Invoices, refer: [http://unicode.org/cldr/data/diff/supplemental/languages_and_territories.html List of all Locales in PHP] ||
+| .locale || This sets the location dependent (date, money, numbers, etc..) formatting used in Simple Invoices.<br>Refer: [http://unicode.org/cldr/data/diff/supplemental/languages_and_territories.html List of all Locales in PHP] ||
 |-
 | .precision || This is the number of decimal places to format numbers with.  Default is 2 ||
 |}
