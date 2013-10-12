@@ -45,7 +45,7 @@ authentication.http 				=
 === Description ===
 
 || *Options* || *Description* ||
-|| .enabled || Authentication is disabled by default,  Enter 'true' to turn it on.  Note: the default username is the emaiis 'demo@simpleinvoices.org' and password is 'demo' ||
+|| .enabled || Authentication is disabled by default,  Enter 'true' to turn it on.  Note: the default username is the email 'demo@simpleinvoices.org' and password is 'demo' ||
 || .http || enter 'true' to use Apache's .htpasswd system.  Note: its up to you to create the .htpasswd file ||
 
 ----
