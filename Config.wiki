@@ -21,7 +21,7 @@ database.params.port   		        	= 3306
 
 === Description ===
 
-The 'database.' section details your database connection details. 
+The '''database.''' section details your database connection details. 
 {| class="wikitable"
 ! Options !! Description
 |-
