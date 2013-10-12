@@ -2,7 +2,7 @@
 
 = config/config.ini settings =
 
-This page details the various options in the Simple Invoices config file ( config/config.ini )
+This page details the various options in the Simple Invoices config file ( <b>config/config.ini</b> )
 
 ----
 
