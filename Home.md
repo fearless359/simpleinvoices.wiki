@@ -5,8 +5,8 @@
 
 ### Features
 
-* (wiki/Product-Attributes)
-* (wiki/Large-Dataset)
+* [Product attributes](wiki/Product-Attributes)
+* [Large dataset support](wiki/Large-Dataset)
 
 ### Misc
 
