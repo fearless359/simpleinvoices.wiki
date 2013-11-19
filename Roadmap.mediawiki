@@ -1,0 +1,16 @@
+== Simple Invoices RoadMap== 
+=== The app ===
+==== High importance ====
+* Recurring invoices _← some code has been contributed - needs alot more work - refer [[Dreamtime]]_
+** This has been completed and will be part of Simple Invoices 2010.2
+** Refer [[Recurrence]]
+* Client login and invoice payments - paypal, google checkout etc ← minor work done on client login - refer dreamtime
+* Workflow (ie. estimates not included in client total, auto set a status on the invoices - sent, final, etc..) ← will happen - no work done yet - refer dreamtime
+** Base of this has been done in Simple Invoices 2010.2 as invoices can now have statuses
+** Refer [[Status]]
+
+==== All ====
+* [[todo]] (stuff we plan on doing soon)
+* [https://github.com/simpleinvoices/simpleinvoices/issues?page=1&state=closed Done] (stuff we've just completed)
+* [https://github.com/simpleinvoices/simpleinvoices/issues Known issues] (issues with released versions)
+* [[Dreamtime | Ideas]] (stuff we are thinking about)
