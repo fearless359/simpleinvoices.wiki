@@ -1,7 +1,7 @@
 == Simple Invoices RoadMap== 
 === The app ===
 ==== High importance ====
-* Recurring invoices _← some code has been contributed - needs alot more work - refer [[Dreamtime]]_
+* Recurring invoices ← some code has been contributed - needs alot more work - refer [[Dreamtime]]
 ** This has been completed and will be part of Simple Invoices 2010.2
 ** Refer [[Recurrence]]
 * Client login and invoice payments - paypal, google checkout etc ← minor work done on client login - refer dreamtime
