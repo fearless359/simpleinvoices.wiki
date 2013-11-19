@@ -1,0 +1,17 @@
+= Simple Invoices 'Jobs' =
+
+Are your a casual developer, UI freak, or just interested in open source? Looking to work on Simple Invoices but git may not be your style. No worries, there are plenty of 'jobs' in the Simple Invoices community that need workers.
+
+Below is a list of jobs/projects that would be a great addition to Simple Invoices, can be worked on independently of developers, and no one else is looking at.
+
+* [[roadmap]]
+* [[roadmap/dreamtime]]
+
+Roles:
+* [[Linux Packaging | Linux packager]]
+* [[Marketing tzar]]
+* [[Testers]]
+
+If you've want to work on any of these (or others go for it), just put a post in the Simple Invoices [http://simpleinvoices.org/forum/7/ dev forum] if you've got any queries, looking for info, or got some code for us :) etc..
+
+If you know of some other jobs for Simple Invoices feel free to update this wiki and/or post in the [http://simpleinvoices.org/forum/7/ dev forum].
