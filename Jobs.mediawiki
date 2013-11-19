@@ -4,8 +4,8 @@ Are your a casual developer, UI freak, or just interested in open source? Lookin
 
 Below is a list of jobs/projects that would be a great addition to Simple Invoices, can be worked on independently of developers, and no one else is looking at.
 
-* [[roadmap]]
-* [[roadmap/dreamtime]]
+* [[Roadmap]]
+* [[Roadmap Dreamtime]]
 
 Roles:
 * [[Linux Packaging | Linux packager]]
