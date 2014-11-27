@@ -2,7 +2,7 @@
 #labels Phase-Implementation,Featured
 
 = Introduction =
-There are several thing a contributor should take care. Since security is becoming more and more an issue we need to stick to some rules in order to make SI saver.
+There are several thing a contributor should take care. Since security is becoming more and more an issue we need to stick to some rules in order to make SI safer.
 
 Table of Contents
 <wiki:toc max_depth="2" />
