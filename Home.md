@@ -11,6 +11,8 @@
 ### Contributions - Code, Money and Resources
 
 * [Github Code Contributions](wiki/GitHub-SI-Contributions)
+* [Financially Support SI Developers](wiki/SI-Monetary-Support)
+* [Provide Resources for SI Development](wiki/Contribute-Resources-to-SI)
 
 ### Misc
 
