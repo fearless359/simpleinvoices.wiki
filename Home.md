@@ -8,6 +8,10 @@
 * [Product attributes](wiki/Product-Attributes)
 * [Large dataset support](wiki/Large-Dataset)
 
+### Contibutions - Code, Money and Resources
+
+* [Github Code Contributions](wiki/GitHub-SI-Contributions)
+
 ### Misc
 
 [All pages](wiki/_pages)
