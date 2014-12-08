@@ -4,9 +4,9 @@ To manually add a domain into SI, edit the initial 3 variable values in the foll
 ````
 /* New Domain Addition */
 
-SET @domainname := 'simpleinvoices.org'; // second domain will now be domain2@simpleinvoices.org
-SET @domainpwd = 'simpleinvoices'; // new domain admin password
-SET @domainnum  := 2;
+SET @domainname:='simpleinvoices.org'; // second domain will now be domain2@simpleinvoices.org
+SET @domainpwd:='simpleinvoices'; // new domain admin password
+SET @domainnum:=2;
 
 INSERT INTO `si_custom_fields` (`cf_id`, `cf_custom_field`, `cf_custom_label`, `cf_display`, `domain_id`) VALUES
  ( 1, 'biller_cf1',   NULL, '0', @domainnum)
