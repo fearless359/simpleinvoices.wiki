@@ -2,6 +2,7 @@
 
 * [Configuration file guide](wiki/config)
 * [Installation guide](wiki/Install)
+* [Manually Add a New SI domain](wiki/Manually-Add-Domain)
 
 ### Features
 
