@@ -137,3 +137,10 @@ SimpleInvoices leverages the following third party libraries for the [[Single Do
 ||[http://tango.freedesktop.org/ Tango icons]  || CC  ||  ||
 ||[http://www.famfamfam.com/lab/icons/silk/ FamFamFam silk icons]  || CC  ||  ||
 ||[http://phpmailer.codeworxtech.com/ PHPMailer]  || CC  || Phpmailer and SMTP class files can just be replaced  ||
+
+--------
+
+== 3rd Party Libraries - current from version 2011.1 ==
+
+[http://smarty.php.net/ Smarty Template Engine]
+
