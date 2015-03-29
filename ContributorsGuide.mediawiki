@@ -142,5 +142,9 @@ SimpleInvoices leverages the following third party libraries for the [[Single Do
 
 == 3rd Party Libraries - current from version 2011.1 ==
 
-[http://smarty.php.net/ Smarty Template Engine]
+Note: this list is currently incomplete
 
+* [http://smarty.php.net/ Smarty Template Engine]
+* [https://github.com/paulopmx/Flexigrid] - Github
+** [http://www.kenthouse.com/blog/2009/07/fun-with-flexigrids/] - Flexigrid tutorial
+** [https://code.google.com/p/flexigrid/] - Flexigrid google code
