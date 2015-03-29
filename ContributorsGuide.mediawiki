@@ -140,7 +140,7 @@ SimpleInvoices leverages the following third party libraries for the [[Single Do
 
 --------
 
-== 3rd Party Libraries - current from version 2011.1 ==
+== 3rd Party Libraries - SDV, version 2011.1 onwards ==
 
 Note: this list is currently incomplete
 
