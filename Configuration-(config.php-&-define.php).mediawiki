@@ -1,13 +1,15 @@
-'''config.php'''  and '''define.php''' explained.
-
 = config/config.php settings =
 
-This page details the various options in the Simple Invoices config file ( <b>config/config.php</b> )
+This page details the various options in the ( <b>config/config.php</b> ) and ( <b>config/define.php</b> ) files.
+
+=== Note: === Refer to [[x]]
+
+
 
 ----
 
 == Database ==
-The '''database.''' section details your database connection parameters. 
+The '''database''' section details your database connection parameters. 
 
 === .php ===
 ```php
@@ -42,7 +44,7 @@ database.params.port   		        	= 3306
 ----
 
 == Authentication ==
-The '''authentication.''' section details your web access mode. 
+The '''authentication''' section details your web access mode. 
 === .php ===
 ```php
 authentication.enabled	 			= false
@@ -61,7 +63,7 @@ authentication.http 				=
 ----
 
 == Data Export ==
-The '''export.''' section details your document export parameters. 
+The '''export''' section details your document export parameters. 
 === .php ===
 ```php
 export.spreadsheet		 		= xls
