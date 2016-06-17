@@ -2,9 +2,7 @@
 
 This page details the various options in the ( <b>config/config.php</b> ) and ( <b>config/define.php</b> ) files.
 
-=== Note: === Refer to [[x]]
-
-
+=== Note: === Refer to [[custom.config.php]] for recommendation on its use rather than making modifications to the '''config.php''' included with the ''SimpleInvoices'' download.
 
 ----
 
