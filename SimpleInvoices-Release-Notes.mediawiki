@@ -1,28 +1,24 @@
-﻿#summary Simple Invoices release notes
-|| *Wiki pages:* ||[todo] ||[done] || [ideas]|| [known_issues] || [notes] ||
+== SVN Trunk ==
 
-<wiki:toc/>
-= SVN Trunk =
-
-== 201x.x (svn trunk) ==
+=== 201x.x (svn trunk) ===
  * remove 'Database Upgrade Manager' from System settings page
  * Escape as much SI data as possible: refer [Escaping]
  * Dutch translation fixed up to work OK
  * Fixed up si_user_roles table has auto increment id of 6
  * add SI version number into GUI - probably in the sys setting  page[http://simpleinvoices.org/forum/discussion/1504/ link]
  * Biller logo uploader [http://simpleinvoices.org/forum/discussion/1354/upload-a-logo-file-the-code/#Item_13 link]
+----
+== 2011 series ==
 
-= 2011 series =
-
-==2011.1 ==
+===2011.1 ===
   * Fixed cron only runs 25 jobs at once issue [http://code.google.com/p/simpleinvoices/issues/detail?id=146 link]
+----
+== 2010 series ==
 
-= 2010 series =
-
-== 2010.2 Update 1 ==
+=== 2010.2 Update 1 ===
   * Fixed teh edit customer issue in 2010.2 Stable [http://simpleinvoices.org/forum/discussion/1375/editing-customers-sql-error/ link]
 
-==2010.2 Stable==
+===2010.2 Stable===
   * Paypal support http://www.simpleinvoices.org/wiki/paypal
   * Recurring invoices http://www.simpleinvoices.org/wiki/recurrence
   * Added Inventory http://simpleinvoices.org/wiki/inventory
@@ -36,20 +32,20 @@
   * Invoice numbering groups added - ie. multiple invoice numbering ranges http://simpleinvoices.org/wiki/invoice_numbering_groups
   * Zend Framework update
 
-==2010.2 Beta 8==
+===2010.2 Beta 8===
   * paypal button updated [http://simpleinvoices.org/forum/discussion/1295/paypal-button-issues/#Item_1 link]
   * .htaccess updated [http://simpleinvoices.org/forum/discussion/1296/htaccess-rewrite/#Item_1 link]
   * update customer credit card issue fixed
   * Quick View html/custom fields issue fixed
 
-==2010.2 Beta 7 ==
+===2010.2 Beta 7 ===
  * Issue with editing invoices in beta 6 fixed
  * Issue with custom fields in beta 6 fixed
  * Fixed biller sales report status issue [http://simpleinvoices.org/forum/discussion/1227/quote-statement-invoice/#Item_4 link]
  * Fixed paid invoices issue [http://simpleinvoices.org/forum/discussion/1248/bug-in-paid-invoices/#Item_3 link] - needs review
  * Fixed Paypal IPN issue fixed re invoice id
 
-==2010.2 Beta 6 ==
+===2010.2 Beta 6 ===
  * Process payment page redone - no more crappy autocomplete
  * Payments - updated to work with the new Invoice ID system
  * Product unit price fomatting update to fix that tax calculation issue with 3+ decimal place product prices
@@ -69,7 +65,7 @@
  * Fixed line 155 & 156 in include/class/invoice.php repeated
  * Update Essential Data and Sample Data json import files
 
-==2010.2 Beta 5 ==
+===2010.2 Beta 5 ===
  * fixed IE manage payments problem
  * adjusted and fixed issue with login page
  * fixed custom_field1 problem
@@ -81,7 +77,7 @@
  * fixed issue with rounding number with lots of decimal places in invoice creation/editing
  * fixed email as PDF invoice name/id
 
-==2010.2 Beta 4 ==
+===2010.2 Beta 4 ===
  * fixed preferences save problem with beta 3
  * fixed products save problem with beta 3
  * fixed email as PDF 0kb sized attachments issue
@@ -90,19 +86,19 @@
  * minor edit to paypal code to make 
  * added indexes on a few fields in the database to speed up the manage payments page when has 100s of records
  
-==2010.2 Beta 3 ==
+===2010.2 Beta 3 ===
  * Added Inventory - refer http://simpleinvoices.org/wiki/inventory
  * fixed add user no role problem
  * fixed decimal place - missing zeros problem
  * fixed cron ACL issue
  * fixed expense extension/2010.2 issues
 
-==2010.2 Beta 2 ==
+===2010.2 Beta 2 ===
  * Fixed tax total and grouping on invoice print issue
  * Fixed issue with various 'manage pages grid not working
  * Fixed issue where blank screen presented if tmp dir not writeable
 
-==2010.2 Beta 1 ==
+===2010.2 Beta 1 ===
  * Added recurring invoices - refer http://simpleinvoices.org/wiki/recurrence
  * Added support for Paypal - http://simpleinvoices.org/wiki/paypal 
  * Added support for Eway payment gateway - http://simpleinvoices.org/wiki/eway
@@ -124,19 +120,20 @@
  * Upgrade to Zend 1.10
  * [http://simpleinvoices.org/forum/discussion/981/solved-customer-name-has-wrong-charset/#Item_1 Look at removing uft8_enocde in manage grid] - Done
 
-==2010.1 ==
+===2010.1 ===
  * update Zend Framework to version 1.9.6
  * add set_include_path(get_include_path() . PATH_SEPARATOR . "./include/"); into init.php 
  * fix autoloader so works with ZF 1.9.6
+----
+== 2009.1 series ==
 
-= 2009.1 series =
-==2009.1 update 1==
+===2009.1 update 1===
  * DB uft change
  * [http://simpleinvoices.org/forum/discussion/888/invoice-amount-differs-from-financial-status-total/#Item_1 Rounding in invoices problem]
  * [http://simpleinvoices.org/forum/discussion/882/error-when-click-extensions-under-the-setting/#Item_2 Extensions - if login on problem fixed]
  * Expense extension - if login on problem fixed
 
-== 2009.1 ==
+=== 2009.1 ===
  * Config file change
  * Minor adjustment to background colours
  * Help link in header now points to http://www.simpleinvoices.org/help
@@ -146,22 +143,22 @@
  * Link to install documentation added to installer pages
  * Database upgrade removed from Settings page as no longer required
 
-== 2009.1 Release Candiate ==
+=== 2009.1 Release Candidate ===
  * Delete invoices - add delete line item taxes
  * Fix email problem in beta 5
  * Config.ini change - display errors now on by default
  * Expense extension added - refer: http://simpleinvoices.org/wiki/expense_extension
 
-== 2009.1 BETA 5 ==
+=== 2009.1 BETA 5 ===
  * Basic installer added
  * Payments page updated
  * Merge docs.php into normal index.php
  * Input validation using http://www.position-relative.net/creation/formValidator/
  * User Add - fill in info from session
- * Sql patch to move all consluting invoices to itemised style
+ * Sql patch to move all consulting invoices to itemised style
  * Total style invoices is now selectable
 
-== 2009.1 BETA 4 ==
+=== 2009.1 BETA 4 ===
  * Simple Invoices now works with E_STRICT error reporting (ie. the 'Manage' pages now work for E_STRICT people)
  * sql port number added into config.ini
  * UI updates
@@ -172,7 +169,7 @@
  * Extensions can now be managed within Simple Invoices and not in the config file - thanks Marcel
  * System defaults table updated to include both domain_id and extension_id fields - so can have different values for a default depending on extension or domain - thanks Marcel
 
-== 2009.1 BETA 3 ==
+=== 2009.1 BETA 3 ===
  * sql patch 163 - tax conversion patch updated
  * email as pdf working now
  * email - now allow multiple email addresses in to or bcc and can be delimited via , or  ; - thanks stella
@@ -180,7 +177,7 @@
  * users table admin - done
  * UI updates
 
-== 2009.1 BETA 2==
+=== 2009.1 BETA 2===
  * Zend Framework upgraded to version 1.7.2
  * monthly sales/payments per year report fixed not to repeat first year
  * quick view cleanup
@@ -221,7 +218,7 @@
  * PDF - change system from requiring the url of the invoice - this should fix lots of peoples PDF problems
    * note: PDF in email is still a work-in-progress
 
-== 2009.1 BETA 1 ==
+=== 2009.1 BETA 1 ===
  * Zend Local added
  * the old $date_format variable has been removed
    * now using the Zend_Date to auto print the date in the locale date format
@@ -238,13 +235,12 @@
  * move phpreports libs from ./modules/reports/.. to ./lib - AP
  * pdf: pdf of the default templated doesnt include some of the borders on the right sides - needs fixing
  * make $tb_prefix a global constant to be accessible in all functions (without global) - now as define
-
-
-= pre 2009.1 series =
+----
+== pre 2009.1 series ==
 
 Complete changelog refer: http://simpleinvoices.org/changelog
 
-== DONE OLD STUFF ==
+=== DONE OLD STUFF ===
  *  sql patch: reset default invoices template to default - Done
  * sql patch: change custom fields to 255 length - up from the current 50 - Done
  * sql patch: change sql_patch field to 255 length - up from the current 50 - Done
