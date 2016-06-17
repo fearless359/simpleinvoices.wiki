@@ -2,14 +2,11 @@
 
 = Common Problems =
 
-Table of Contents
-<wiki:toc max_depth="2" />
-
 ----
 
 == No data showing in the grid==
 
-A number of users report that no data display in the 'grid/manage' pages
+A number of users report that no data display in the 'grid/manage' pages.
 
 ie. http://demo.simpleinvoices.org/index.php?module=invoices&view=manage
 The most common cause for this is that the PHP error_reporting level is set to high and that messages are being displayed in the xml file (that the grids use) which cause the grids not to show data/
@@ -52,7 +49,7 @@ phpSettings.display_errors 			= 0
 
 ===Solution===
 
-If your logo is not displaying on the PDF of the invoice but is displaying OK on the print preview all you need to do is install PHP-GD. Thats the GD extension for PHP, make sure its enabled - check your phpinfo.php file and all should be fine
+If your logo is not displaying on the PDF of the invoice but is displaying OK on the print preview all you need to do is install PHP-GD. That's the GD extension for PHP, make sure its enabled - check your phpinfo.php file and all should be fine
 
 Thanks to JBHewitt on the forum for this one!!
 
@@ -76,7 +73,7 @@ allow_url_include  = 1
 
 ===If you've got Apache authentication or a firewall configured===
 
-Your webserver needs to be able access your site - so if you have any firewall rules or Auth directives which might prevent localhost (or your webserver's public address) from accessing files, you will need to change them. For example, if you had set up Apache password protection for your site using AuthType Digest or AuthType Basic, you would need to add <b>Allow from</b> rules to let the server access the site without needing to authenticate itself:
+Your web server needs to be able access your site - so if you have any firewall rules or Auth directives which might prevent localhost (or your webserver's public address) from accessing files, you will need to change them. For example, if you had set up Apache password protection for your site using AuthType Digest or AuthType Basic, you would need to add <b>Allow from</b> rules to let the server access the site without needing to authenticate itself:
 
 {{{
 		AuthType Digest
