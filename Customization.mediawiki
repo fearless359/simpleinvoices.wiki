@@ -1,4 +1,4 @@
-We want to make customizing SimpleInvoice a breeze, while allowing your customizations to survive future updates. There are two ways to do that:
+We want to make customizing SimpleInvoices a breeze, while allowing your customizations to survive future updates. There are two ways to do that:
 
 == Hooks ==
 ''For basic needs like adding a Header/Footer, some CSS and menus.''
