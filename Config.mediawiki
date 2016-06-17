@@ -1,16 +1,16 @@
-'''config.ini'''  and '''define.php''' explained.
+'''config.php'''  and '''define.php''' explained.
 
-= config/config.ini settings =
+= config/config.php settings =
 
-This page details the various options in the Simple Invoices config file ( <b>config/config.ini</b> )
+This page details the various options in the Simple Invoices config file ( <b>config/config.php</b> )
 
 ----
 
 == Database ==
 The '''database.''' section details your database connection parameters. 
 
-=== .ini ===
-```ini
+=== .php ===
+```php
 database.adapter        			= pdo_mysql
 database.utf8        	              		= true
 database.params.host     			= localhost
@@ -43,8 +43,8 @@ database.params.port   		        	= 3306
 
 == Authentication ==
 The '''authentication.''' section details your web access mode. 
-=== .ini ===
-```ini
+=== .php ===
+```php
 authentication.enabled	 			= false
 authentication.http 				= 
 ```
@@ -62,8 +62,8 @@ authentication.http 				=
 
 == Data Export ==
 The '''export.''' section details your document export parameters. 
-=== .ini ===
-```ini
+=== .php ===
+```php
 export.spreadsheet		 		= xls
 export.wordprocessor	 			= doc
 export.pdf.screensize 	 			= 800
@@ -100,13 +100,13 @@ export.pdf.bottommargin 			= 15
 == Localization ==
 The '''local.''' section details your localisations. 
 
-=== .ini ===
-```ini
+=== .php ===
+```php
 local.locale					= en-gb
 local.precision					= 2
 ```
 
-=== Descritpion ===
+=== Description ===
 
 {| class="wikitable"
 ! Options !! Description !! Note
@@ -120,8 +120,8 @@ local.precision					= 2
 == Email settings ==
 The '''email..''' section details email send settings. 
 
-=== .ini ===
-```ini
+=== .php ===
+```php
 email.host 					= localhost
 email.smtp_auth				 	= false
 email.username			 		=  
@@ -154,8 +154,8 @@ email.ack 					= false
 == Debug level ==
 The debug '''level.''' used within Simple Invoices
 
-=== .ini ===
-```ini
+=== .php ===
+```php
 debug.level 						= All
 ```
 
@@ -169,8 +169,8 @@ debug.level 						= All
 
 == Error reporting==
 The '''error.''' section sets the [http://php.net/manual/en/function.error-reporting.php PHP error reporting level] in SimpleInvoices.
-=== .ini ===
-```ini
+=== .php ===
+```php
 debug.error_reporting 					= 0
 ```
 
@@ -190,8 +190,8 @@ Some of the main ones to use are
 ----
 
 == Timezone ==
-=== .ini ===
-```ini
+=== .php ===
+```php
 phpSettings.date.timezone 			= UTC
 ```
 
@@ -203,8 +203,8 @@ Set this to your timezone, UTC is the default. Refer: [http://au.php.net/manual/
 == Display errors==
 This sets the php settings for displaying errors and startup errors.
 
-=== .ini ===
-```ini
+=== .php ===
+```php
 phpSettings.display_startup_errors 	        = 0
 phpSettings.display_errors 			= 0
 ```
@@ -221,8 +221,8 @@ phpSettings.display_errors 			= 0
 
 == Version info ==
 
-=== .ini ===
-```ini
+=== .php ===
+```php
 version.name					= 2009.1
 ```
 
