@@ -1,17 +1,20 @@
-As of SimpleInvoices 2013 a new feature 'Product Attributes' has been added.  This allows you add to custom list or input boxes to products, so when you create an invoice you can fill in various attributes for each line item / product
+## Product Attributes
 
-For example, if a product was 'T-Shirt' you could create a list product attribute called 'Size' and add 'S,M, and L' to that list
+**Product Attributes** allow a _Product_ to have a custom list of input boxes that can be set differently for each invoice in which the product is included.
 
-The same product attribute can be assigned to multiple products and each product can have multiple product attributes
+For example, a product is created for **T-shirts** and needs **Product Attributes** for size and color. The size attribute will allow settings for **L**, **M** and **S**. The color attribute will be set to **Red** and **White**.
 
-The available types of product attributes are _list_ (html drop downs), _decimal_ (SI formats the input on the invoice as money) and, _free_ which is un-formatted free text
+The same **Product Attribute** can be assigned to multiple products and each product can have multiple attributes.
+
+The available Product Attribute **Types** are:
+* **list** - An HTML drop down
+* **decimal** - Input is formatted as currency
+* **free** - Unformatted, free form text
 
 ### Example
-
-In the below screenshot the product 'Product' has 3 product attributes assigned to it (Size, Color, and Text)
-
-Size is a list which contains (S,M,L)
-Color is a list which contains (Red, White)
-Text is a free text field
+The following screenshot displays a product with the following 3 attributes:
+* Size is a list which contains (S,M,L)
+* Color is a list which contains (Red, White)
+* Text is a free text field
 
 ![Example invoice with Product Attributes](https://googledrive.com/host/0B3qPjbk9su5uT0pQdVhVYXVUbEk/Dev/si_wiki_product_attributes.png)
